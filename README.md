@@ -51,6 +51,7 @@ iot-ruangan/
 │   ├── mosquitto.conf
 │   └── passwd          # dibuat otomatis, jangan dibagikan
 ├── data/
+├── screenshoot
 └── logs/
 ```
 
