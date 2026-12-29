@@ -292,5 +292,3 @@ docker compose stop
 ## Keamanan
 
 Konfigurasi ini untuk praktikum, tanpa enkripsi TLS. Jangan membuka port 1883, 9001, atau 1880 ke internet, dan jangan membagikan file `passwd` atau password.
-#   P R O J E C T _ U A S _ I O T _ A N J A R - P R I Y O - T R I - J A T M I K O _ 2 6 0 5 1 0 1 0 6 5 L  
- 
